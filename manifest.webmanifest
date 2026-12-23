@@ -1,0 +1,10 @@
+{
+  "name": "WordFantasy",
+  "short_name": "WordFantasy",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#11101b",
+  "theme_color": "#11101b",
+  "description": "Escritura y construcción de mundos sin conexión",
+  "icons": []
+}
